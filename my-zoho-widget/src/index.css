@@ -1,0 +1,6 @@
+@import './styles/dashboard.css';
+
+body {
+	min-width: 320px;
+}
+
